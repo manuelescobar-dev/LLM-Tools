@@ -64,6 +64,7 @@ The Memory Requirements Calculator helps estimate the memory needed to run or tr
 
 - **Inference:** Number of parameters × Precision (usually 2 or 4 Bytes)
 - **Training:** 4–6 times the inference resources
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ### Inference
 
